@@ -1,0 +1,11 @@
+*
+!.gitignore
+!app.py
+!templates/
+!requirements.txt
+!README.md
+!tests/
+!MARKETING.md
+!ACQUISITION.md
+!tests/*.py
+!templates/*.html
